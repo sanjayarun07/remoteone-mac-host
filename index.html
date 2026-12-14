@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteOne Mac Host — download for Mac</title>
+<meta name="description" content="The free Mac helper for RemoteOne Mac. Install it on your Mac, scan a QR code, and see and control your Mac from your phone.">
+<meta name="theme-color" content="#0B0D11">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #0B0D11; --bg2: #1E252D; --card: #151A20; --line: #2A323C;
+    --text: #E3E6EA; --muted: #97A1AD; --lime: #B9FF73; --ink: #0B0D11;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--text);
+    background: radial-gradient(1100px 600px at 50% -10%, var(--bg2), var(--bg) 70%) fixed var(--bg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 72px; }
+  a { color: var(--lime); }
+  h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; margin: 22px 0 12px; }
+  h2 { font-size: 22px; letter-spacing: -0.01em; margin: 0 0 14px; }
+  p { margin: 0 0 12px; }
+  .hero { text-align: center; }
+  .hero img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 18px 50px rgba(0,0,0,.55); }
+  .lede { color: var(--muted); font-size: 19px; max-width: 34em; margin: 0 auto 28px; }
+  .button {
+    display: inline-block; background: var(--lime); color: var(--ink); text-decoration: none;
+    font-weight: 650; font-size: 18px; padding: 15px 30px; border-radius: 14px;
+    box-shadow: 0 0 0 1px rgba(185,255,115,.35), 0 10px 40px rgba(185,255,115,.18);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .button:hover { transform: translateY(-1px); box-shadow: 0 0 0 1px rgba(185,255,115,.5), 0 14px 46px rgba(185,255,115,.26); }
+  .button:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 26px 20px; margin-top: 22px; }
+  .hero + section { margin-top: 48px; }
+  ol, ul { margin: 0; padding-left: 1.3em; }
+  li { margin-bottom: 10px; }
+  li::marker { color: var(--lime); font-weight: 650; }
+  .muted { color: var(--muted); }
+  code {
+    font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text);
+    background: #0E1217; border: 1px solid var(--line); border-radius: 8px; padding: 2px 6px; word-break: break-all;
+  }
+  pre { margin: 8px 0 12px; }
+  pre code { display: block; padding: 10px 12px; }
+  footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 40px; }
+  @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="" width="112" height="112">
+    <h1>RemoteOne Mac Host</h1>
+    <p class="lede">The free helper that lets the RemoteOne Mac app see and control your Mac from your phone. It lives in the menu bar and talks only to phones you pair.</p>
+    <a class="button" href="RemoteOne-Mac-Host-1.0.0.dmg" download>Download for Mac</a>
+    <p class="meta">Version 1.0.0 · 16 MB · macOS 14 or later · Apple silicon and Intel</p>
+  </div>
+
+  <section>
+    <h2>Set it up</h2>
+    <ol>
+      <li>Open the downloaded file and drag <strong>RemoteOne Mac Host</strong> into Applications.</li>
+      <li>Open it from Applications. Its icon appears in the menu bar at the top of the screen.</li>
+      <li>Allow <strong>Screen Recording</strong> and <strong>Accessibility</strong> when the helper asks. Screen Recording lets your phone see the Mac; Accessibility lets it click and type. You can change both in System Settings → Privacy &amp; Security.</li>
+      <li>Click the menu bar icon, choose <strong>Pair a phone</strong>, and scan the QR code with the RemoteOne Mac app.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What you can do</h2>
+    <ul>
+      <li>View the whole screen or a single window, with sound.</li>
+      <li>Control it by touch or as a trackpad, in portrait or full-screen landscape.</li>
+      <li>Add a virtual display shaped like your phone and move a window onto it.</li>
+      <li>Use it at home on Wi-Fi, or from anywhere if both devices are on the same Tailscale network.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>Your screen goes directly from your Mac to your paired phone and is encrypted end to end. There are no accounts and no RemoteOne servers in between. Pairing keys are kept in your Mac's login keychain, and you can remove a phone at any time from the menu.</p>
+  </section>
+
+  <section>
+    <h2>Check the download</h2>
+    <p class="muted">The app is signed with an Apple Developer ID and notarized by Apple, so it opens without a warning. To check the file yourself, run this in Terminal and compare the result:</p>
+    <pre><code>shasum -a 256 ~/Downloads/RemoteOne-Mac-Host-1.0.0.dmg</code></pre>
+    <p><code>9c16b4669cc84d96ceebf50ed2fda077b30728bdaa9cfce5c4a6f208e5989c4a</code></p>
+  </section>
+
+  <footer>RemoteOne Mac Host 1.0.0</footer>
+</main>
+</body>
+</html>
